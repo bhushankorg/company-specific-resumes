@@ -1,0 +1,27 @@
+% Custom styles for resume
+% Include this file in your main resume.tex with: \input{../shared/styles/custom.sty}
+
+% Custom colors
+\definecolor{darkblue}{RGB}{0,51,102}
+\definecolor{lightblue}{RGB}{51,102,153}
+\definecolor{gray}{RGB}{128,128,128}
+
+% Custom commands for consistent formatting
+\newcommand{\companyname}[1]{\textbf{\color{darkblue}#1}}
+\newcommand{\jobtitle}[1]{\textit{\color{lightblue}#1}}
+\newcommand{\techstack}[1]{\textit{\color{gray}Technologies: #1}}
+
+% Section spacing
+\renewcommand{\section}[1]{%
+  \par\vspace{0.3cm}%
+  \phantomsection{}%
+  \addcontentsline{toc}{section}{#1}%
+  {\color{darkblue}\Large\bfseries #1}%
+  \par\vspace{0.1cm}%
+  \hrule%
+  \par\vspace{0.2cm}%
+}
+
+% Custom bullet points
+\renewcommand{\labelitemi}{\color{darkblue}$\bullet$}
+\renewcommand{\labelitemii}{\color{lightblue}$\circ$}

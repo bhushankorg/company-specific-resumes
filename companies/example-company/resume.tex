@@ -1,0 +1,93 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+% Modern CV theme and style
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+
+% Character encoding
+\usepackage[utf8]{inputenc}
+
+% Page margins
+\usepackage[scale=0.75]{geometry}
+
+% Personal information
+\name{Your}{Name}
+\title{Software Engineer}
+\address{Your Address}{City, State ZIP}{Country}
+\phone[mobile]{+1~(555)~123~4567}
+\email{your.email@example.com}
+\homepage{yourwebsite.com}
+\social[linkedin]{yourlinkedin}
+\social[github]{yourgithub}
+
+% Optional photo (uncomment to use)
+% \photo[64pt][0.4pt]{picture}
+
+% Quote (optional)
+\quote{Passionate software engineer with expertise in full-stack development and a strong focus on scalable solutions.}
+
+\begin{document}
+
+\makecvtitle
+
+\section{Education}
+\cventry{2018--2022}{Bachelor of Science in Computer Science}{University Name}{City, State}{GPA: 3.8/4.0}{
+    \begin{itemize}
+        \item Relevant Coursework: Data Structures, Algorithms, Software Engineering, Database Systems
+        \item Dean's List: Fall 2020, Spring 2021
+    \end{itemize}
+}
+
+\section{Experience}
+\cventry{2022--Present}{Software Engineer}{Company Name}{City, State}{}{
+    \begin{itemize}
+        \item Developed and maintained web applications using React, Node.js, and PostgreSQL
+        \item Collaborated with cross-functional teams to deliver features on time
+        \item Improved application performance by 30\% through code optimization
+        \item Mentored junior developers and conducted code reviews
+    \end{itemize}
+}
+
+\cventry{2021--2022}{Software Engineering Intern}{Previous Company}{City, State}{}{
+    \begin{itemize}
+        \item Built REST APIs using Python and Flask
+        \item Implemented automated testing resulting in 95\% code coverage
+        \item Participated in agile development processes and sprint planning
+    \end{itemize}
+}
+
+\section{Technical Skills}
+\cvitem{Languages}{Python, JavaScript, TypeScript, Java, C++, SQL}
+\cvitem{Frameworks}{React, Node.js, Express, Django, Spring Boot}
+\cvitem{Databases}{PostgreSQL, MongoDB, Redis}
+\cvitem{Tools}{Git, Docker, AWS, Jenkins, Jira}
+\cvitem{Other}{RESTful APIs, Microservices, Agile/Scrum, Test-Driven Development}
+
+\section{Projects}
+\cventry{2023}{E-commerce Platform}{Personal Project}{}{}{
+    \begin{itemize}
+        \item Built a full-stack e-commerce application with React frontend and Node.js backend
+        \item Implemented secure payment processing using Stripe API
+        \item Deployed on AWS with CI/CD pipeline using GitHub Actions
+        \item \textit{Technologies:} React, Node.js, PostgreSQL, AWS, Docker
+    \end{itemize}
+}
+
+\cventry{2022}{Task Management App}{Team Project}{}{}{
+    \begin{itemize}
+        \item Developed a collaborative task management application for teams
+        \item Implemented real-time updates using WebSocket connections
+        \item Used React for frontend and Express.js for backend development
+        \item \textit{Technologies:} React, Express.js, MongoDB, Socket.io
+    \end{itemize}
+}
+
+\section{Certifications}
+\cvitem{2023}{AWS Certified Solutions Architect - Associate}
+\cvitem{2022}{Oracle Certified Associate, Java SE 11 Developer}
+
+\section{Awards and Achievements}
+\cvitem{2023}{Employee of the Month - Outstanding contribution to product development}
+\cvitem{2022}{Best Final Year Project - University Computer Science Department}
+
+\end{document}
